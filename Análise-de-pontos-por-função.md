@@ -11,7 +11,7 @@ entregados.
 4. Com a utilização da técnica é possível tomar decisões do tipo “Make or Buy”, seria a decisão de desenvolver um sistema ou comprar uma solução pronta no mercado. 
 5. Utilizar a medida para fundamentar contratos de compra e venda de
 softwares ou contratar serviços.
-# 2. COMO REALIZAR A CONTAGEM DE PONTO DE FUNÇÃO
+# 2. Como realizar Análise de Ponto de Função
 1. Determinar o tipo de contagem
 2. Identificar o escopo da contagem e a fronteira da aplicação
 3. Contar funções: Tipo dados e Tipo transação

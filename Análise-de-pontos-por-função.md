@@ -1,8 +1,8 @@
-#** 1. Introdução**
+#1. Introdução
 Neste documento se encontra a apresentação da arquitetura e práticas recomendadas que serão utilizadas na implementação do sistema bem como restrições seguidas no projeto.
-##** 1.1 Análise de Ponto de Função**
+##1.1 Análise de Ponto de Função
 Análise de Ponto de Função é uma técnica de medição do tamanho funcional de um software. Essas funções são operações extraídas dos requisitos funcionais gerados a partir da visão do usuário. APF tem por definição medir o que o software faz, e não como ele foi construído, portanto o processo de medição é fundamentado em uma avaliação padronizada dos requisitos lógicos do usuário. 
-## **1.2 Objetivo**
+## 1.2 Objetivo
 1. Controlar o andamento da produtividade de um determinado software. Um sistema pode ter mais de uma equipe envolvida em
 seu desenvolvimento, é possível avaliar a produtividade de diferentes equipes pela quantidade de Pontos de Função
 entregados.
@@ -11,7 +11,7 @@ entregados.
 4. Com a utilização da técnica é possível tomar decisões do tipo “Make or Buy”, seria a decisão de desenvolver um sistema ou comprar uma solução pronta no mercado. 
 5. Utilizar a medida para fundamentar contratos de compra e venda de
 softwares ou contratar serviços.
-# **2. COMO REALIZAR A CONTAGEM DE PONTO DE FUNÇÃO**
+# 2. COMO REALIZAR A CONTAGEM DE PONTO DE FUNÇÃO
 1. Determinar o tipo de contagem
 2. Identificar o escopo da contagem e a fronteira da aplicação
 3. Contar funções: Tipo dados e Tipo transação

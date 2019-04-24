@@ -23,9 +23,9 @@
 ## Responsável: Cleyton
 ## Responsabilidades:
 * Define a estrutura de dados do aplicativo, como:
-1. mesas,
+1. tabelas,
 1. índices,
-1. opiniões,
+1. visões,
 1. gatilhos,
 1. etc.
 

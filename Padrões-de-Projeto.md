@@ -49,6 +49,85 @@ public class FirebaseUtils {
 <h3>DAO (Data Access Object)</h3>
 <p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p?
 
+```java
+public class AgendamentoDAO {
+
+    public static DatabaseReference getDatabaseReference(){
+        return FirebaseDatabase.getInstance().getReference("agendamentos");
+    }
+
+    public void save(Agendamento agendamento){
+        if(agendamento == null){
+            return;
+        }
+
+        DatabaseReference mDatabase = getDatabaseReference();
+        agendamento.setmId(mDatabase.push().getKey());
+        mDatabase.child(agendamento.getmId()).setValue(agendamento);
+    }
+
+    public void remove(Agendamento agendamento, DatabaseReference.CompletionListener completionListener) {
+        DatabaseReference mDatabase = getDatabaseReference();
+        mDatabase.child(agendamento.getmId()).removeValue(completionListener);
+    }
+
+    public void update(Agendamento agendamento){
+        DatabaseReference databaseReference = getDatabaseReference();
+        databaseReference.child(agendamento.getmId()).setValue(agendamento);
+    }
+}
+```
+
 <h3>Adapter</h3>
 <p align="justify">Converter a interface de uma classe em outra interface esperada pelos clientes. Adapter permite a comunicação entre classes que não poderiam trabalhar juntas devido a incompatibilidade de suas interfaces.</p>
 
+```java
+public class EstabelecimentoAdapter extends BaseAdapter {
+
+    private final ArrayList<Estabelecimento> estabelecimentos;
+    private Activity act;
+
+    public  EstabelecimentoAdapter(ArrayList<Estabelecimento> estabelecimentos, Activity act) {
+        this.estabelecimentos = estabelecimentos;
+        this.act = act;
+    }
+
+    @Override
+    public int getCount() {
+        return this.estabelecimentos.size() ;
+    }
+
+    @Override
+    public Object getItem(int position) {
+        return this.estabelecimentos.get(position);
+    }
+
+    @Override
+    public long getItemId(int position) {
+        return position;
+    }
+
+    @Override
+    public View getView(int position, View convertView, ViewGroup parent) {
+        View view = act.getLayoutInflater().inflate(R.layout.item_salao, parent, false);
+
+
+        Estabelecimento novo = estabelecimentos.get(position);
+
+        TextView nome = (TextView)view.findViewById(R.id.tvNomeSalao);
+        TextView descricao = (TextView)view.findViewById(R.id.tvEnderecoSalao);
+
+        ImageView imagem = (ImageView)view.findViewById(R.id.ivFotoSalao);
+
+        nome.setText(novo.getmNome());
+        descricao.setText(novo.getmDescricao());
+        //imagem.setImageResource(R.drawable.java);
+
+        if(novo.getImg() != null){
+            new ImageDownloaderTask(imagem).execute(novo.getImg());
+        }
+
+        return view;
+    }
+}
+```

@@ -52,6 +52,7 @@ public class FirebaseUtils {
 
 <h3>DAO (Data Access Object)</h3>
 <p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p>
+
 ```java
 public class AgendamentoDAO {
 

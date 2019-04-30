@@ -14,7 +14,10 @@ View é a camada responsável por manipular os eventos da interface do usuário 
 Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
 Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode ser tolerada uma pequena variação que não afete drasticamente o projeto de acordo com as regras de negócio de modo a adaptar o modelo puro do MVP.</p>
 
-<h3> Visão geral</h3>
+<h3>Visão geral</h3>
+
+***
+
 ![](https://github.com/DanilloMLS/Belapp/blob/master/visao.png)
 
 <h1>3. Padrões de Projeto</h1>

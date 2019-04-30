@@ -1,33 +1,34 @@
 <h1>Introdução</h1>
-<p>Neste documento se encontra a apresentação do padrão de arquitetura e dos padrões de projeto que serão utilizadas na implementação do sistema.</p>
+<p align="justify">Neste documento se encontra a apresentação do padrão de arquitetura e dos padrões de projeto que serão utilizadas na implementação do sistema.</p>
 
 <h1>Padrão de Arquitetura</h1>
 <h2>Introdução</h2> 
-<p>Um padrão de arquitetura é uma solução geral e reutilizável para um problema que ocorre com frequência em arquitetura de software dentro de um determinado contexto. Padrões de arquitetura são similares aos padrões de projeto de software, mas possuem um escopo mais amplo.</p> 
+<p align="justify">Um padrão de arquitetura é uma solução geral e reutilizável para um problema que ocorre com frequência em arquitetura de software dentro de um determinado contexto. Padrões de arquitetura são similares aos padrões de projeto de software, mas possuem um escopo mais amplo.</p> 
 
 <h2>Padrão de Arquitetura usado no projeto</h2>
 <h3>MVP (Model-View-Presenter)</h3>
-<p>O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.
+<p align="justify">O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.
 View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
 
-<p>O Model é responsável por manipular os dados que são persistidos pela aplicação, o que inclui fazer as validações necessárias antes que esses dados possam ser armazenados no banco de dados do aplicativo.
+<p align="justify">O Model é responsável por manipular os dados que são persistidos pela aplicação, o que inclui fazer as validações necessárias antes que esses dados possam ser armazenados no banco de dados do aplicativo.
 Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
 Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode ser tolerada uma pequena variação que não afete drasticamente o projeto de acordo com as regras de negócio de modo a adaptar o modelo puro do MVP.</p>
 
-Padrões de Projeto
-Introdução
-Padrões de Projeto são soluções gerais sobre como lidar problemas que acontecem recorrentemente em um determinado contexto no projeto de software. Um padrão de projeto é um template (descrição ou modelo) de como resolver um problema recorrente e que pode ser usado em muitas situações diferentes, ou seja, os padrões de projeto nada mais são as melhores práticas (formalizadas, testadas e validadas) para resolver problemas comuns no desenvolvimento de aplicações e sistemas.
-Tipos de Padrões de Projeto Usados no BelApp
-Criacional 
-Singleton
-É um padrão que tem como objetivo garantir que uma classe só tenha uma única instância, e prover um ponto de acesso global a ela.
+<h2>Padrões de Projeto</h2>
+<h3>Introdução</h3>
+<p align="justify">Padrões de Projeto são soluções gerais sobre como lidar problemas que acontecem recorrentemente em um determinado contexto no projeto de software. Um padrão de projeto é um template (descrição ou modelo) de como resolver um problema recorrente e que pode ser usado em muitas situações diferentes, ou seja, os padrões de projeto nada mais são as melhores práticas (formalizadas, testadas e validadas) para resolver problemas comuns no desenvolvimento de aplicações e sistemas.</p>
 
-Estrutural
+<h3>Tipos de Padrões de Projeto Usados no BelApp</h2>
+
+<h3>Singleton</h3>
+<p align="justify">É um padrão que tem como objetivo garantir que uma classe só tenha uma única instância, e prover um ponto de acesso global a ela.</p>
+
 Facade
-Oferecer uma interface única para um conjunto de interfaces de um subsistema. Facade define uma interface de nível mais elevado que torna o subsistema mais fácil de usar, ou seja, o padrão Facade oculta a complexidade de uma ou mais classes através da sua fachada (classe única), mediando a interação entre o cliente e o subsistema (encapsulando os detalhes de implementação do cliente e subsistema), assim diminuindo o acoplamento. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.
-DAO (Data Access Object)
-Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.
+<p align="justify">Oferecer uma interface única para um conjunto de interfaces de um subsistema. Facade define uma interface de nível mais elevado que torna o subsistema mais fácil de usar, ou seja, o padrão Facade oculta a complexidade de uma ou mais classes através da sua fachada (classe única), mediando a interação entre o cliente e o subsistema (encapsulando os detalhes de implementação do cliente e subsistema), assim diminuindo o acoplamento. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.</p>
 
-Adapter
-Converter a interface de uma classe em outra interface esperada pelos clientes. Adapter permite a comunicação entre classes que não poderiam trabalhar juntas devido a incompatibilidade de suas interfaces.
+<h3>DAO (Data Access Object)</h3>
+<p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p?
+
+<h3>Adapter</h3>
+<p align="justify">Converter a interface de uma classe em outra interface esperada pelos clientes. Adapter permite a comunicação entre classes que não poderiam trabalhar juntas devido a incompatibilidade de suas interfaces.</p>
 

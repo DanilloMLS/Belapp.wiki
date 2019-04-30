@@ -1,5 +1,5 @@
-#Introdução
-Neste documento se encontra a apresentação do padrão de arquitetura e dos padrões de projeto que serão utilizadas na implementação do sistema.
+<h1>Introdução</h1>
+<p>Neste documento se encontra a apresentação do padrão de arquitetura e dos padrões de projeto que serão utilizadas na implementação do sistema.</p>
 
 #Padrão de Arquitetura
 Introdução 

@@ -5,7 +5,7 @@
 <h2>2.1 Introdução</h2> 
 <p align="justify">Um padrão de arquitetura é uma solução geral e reutilizável para um problema que ocorre com frequência em arquitetura de software dentro de um determinado contexto. Padrões de arquitetura são similares aos padrões de projeto de software, mas possuem um escopo mais amplo.</p> 
 
-<h2>2.2Padrão de Arquitetura usado no projeto</h2>
+<h2>2.2 Padrão de Arquitetura usado no projeto</h2>
 <h3>MVP (Model-View-Presenter)</h3>
 <p align="justify">O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.
 View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
@@ -14,18 +14,35 @@ View é a camada responsável por manipular os eventos da interface do usuário 
 Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
 Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode ser tolerada uma pequena variação que não afete drasticamente o projeto de acordo com as regras de negócio de modo a adaptar o modelo puro do MVP.</p>
 
-<h3>2.3 Visão geral</h3>
+<h3> Visão geral</h3>
 ![](https://github.com/DanilloMLS/Belapp/blob/master/visao.png)
 
-<h2>3. Padrões de Projeto</h2>
-<h3>3.1 Introdução</h3>
+<h1>3. Padrões de Projeto</h1>
+<h2>3.1 Introdução</h2>
 <p align="justify">Padrões de Projeto são soluções gerais sobre como lidar problemas que acontecem recorrentemente em um determinado contexto no projeto de software. Um padrão de projeto é um template (descrição ou modelo) de como resolver um problema recorrente e que pode ser usado em muitas situações diferentes, ou seja, os padrões de projeto nada mais são as melhores práticas (formalizadas, testadas e validadas) para resolver problemas comuns no desenvolvimento de aplicações e sistemas.</p>
 
-<h3>3.1 Tipos de Padrões de Projeto Usados no BelApp</h2>
+<h2>3.1 Tipos de Padrões de Projeto Usados no BelApp</h2>
 
 <h3>Singleton</h3>
 <p align="justify">É um padrão que tem como objetivo garantir que uma classe só tenha uma única instância, e prover um ponto de acesso global a ela.</p>
 
+```java
+public class FirebaseUtils {
+
+    private static FirebaseDatabase mFirebaseDatabase;
+    private static DatabaseReference mDatabaseReference;
+    private static FirebaseAuth mFirebaseAuth;
+
+    private FirebaseUtils(){}
+
+    public static FirebaseDatabase getmFirebaseDatabase() {
+        if (mFirebaseDatabase == null) {
+            mFirebaseDatabase = FirebaseDatabase.getInstance();
+            mFirebaseDatabase.setPersistenceEnabled(true);
+        }
+        return mFirebaseDatabase;
+    }
+```
 <h3>Facade</h3>
 <p align="justify">Oferecer uma interface única para um conjunto de interfaces de um subsistema. Facade define uma interface de nível mais elevado que torna o subsistema mais fácil de usar, ou seja, o padrão Facade oculta a complexidade de uma ou mais classes através da sua fachada (classe única), mediando a interação entre o cliente e o subsistema (encapsulando os detalhes de implementação do cliente e subsistema), assim diminuindo o acoplamento. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.</p>
 

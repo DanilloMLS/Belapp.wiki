@@ -29,6 +29,9 @@ Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode
 
 > Cada pattern descreve um problema que ocorre várias vezes ao nosso redor e com isso, descrevem a solução para o problema de uma maneira que você pode usar essa solução diversas vezes sem ter que fazer a mesma coisa duas ou mais vezes.</p>
 
+## **⚠️ATENÇÃO!!!**
+<p align="justify">Design patterns não são a bala de prata (solução de todos os problemas). Você deve ter o entendimento geral do seu problema, generalizá-lo e então aplicar o pattern apropriado para a solução desse problema. Porém, nem todos os problemas requerem um design pattern. É verdade que o design pattern pode ajudar a tornar problemas complexos em problemas simples, porém eles também podem tornar problemas simples em problemas complexos
+
 <h2>3.1 Tipos de Padrões de Projeto Usados no BelApp</h2>
 
 <h3>Singleton</h3>

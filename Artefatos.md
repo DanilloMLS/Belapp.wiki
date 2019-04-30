@@ -5,3 +5,5 @@
 [Telas do protótipo](https://drive.google.com/open?id=1bpAVpLb3HCKTWN3FFoFxKO_yP7b3_nMb)
 
 [Regra de negócio](https://drive.google.com/open?id=1YEExZIWIRcqIMyujqBgskfTiuHpFQmb4)
+
+[Documento de visão](https://drive.google.com/open?id=1U6rzeMOZ8uUD91tHh12ytepGpDN5u6zE)

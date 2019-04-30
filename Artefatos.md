@@ -3,3 +3,5 @@
 [Declaração de originalidade](https://drive.google.com/open?id=1y_ya9AlyedPvUil_7irSamPturAUFz0T)
 
 [Telas do protótipo](https://drive.google.com/open?id=1bpAVpLb3HCKTWN3FFoFxKO_yP7b3_nMb)
+
+[Regra de negócio](https://drive.google.com/open?id=1YEExZIWIRcqIMyujqBgskfTiuHpFQmb4)

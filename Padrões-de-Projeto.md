@@ -9,10 +9,12 @@
 <h3>MVP (Model-View-Presenter)</h3>
 <p align="justify">O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.</p>
 
-<p align="justify">View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
+<p align="justify"> View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
 
-<p align="justify">O Model é responsável por manipular os dados que são persistidos pela aplicação, o que inclui fazer as validações necessárias antes que esses dados possam ser armazenados no banco de dados do aplicativo.
-Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
+<p align="justify"> O Model é responsável por manipular os dados que são persistidos pela aplicação, o que inclui fazer as validações necessárias antes que esses dados possam ser armazenados no banco de dados do aplicativo.
+
+<p align="justify"> Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
+
 Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode ser tolerada uma pequena variação que não afete drasticamente o projeto de acordo com as regras de negócio de modo a adaptar o modelo puro do MVP.</p>
 
 <h3>Visão geral</h3>
@@ -23,7 +25,9 @@ Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode
 
 <h1>3. Padrões de Projeto</h1>
 <h2>3.1 Introdução</h2>
-<p align="justify">Padrões de Projeto são soluções gerais sobre como lidar problemas que acontecem recorrentemente em um determinado contexto no projeto de software. Um padrão de projeto é um template (descrição ou modelo) de como resolver um problema recorrente e que pode ser usado em muitas situações diferentes, ou seja, os padrões de projeto nada mais são as melhores práticas (formalizadas, testadas e validadas) para resolver problemas comuns no desenvolvimento de aplicações e sistemas.</p>
+<p align="justify">Padrões de Projeto são soluções gerais sobre como lidar problemas que acontecem recorrentemente em um determinado contexto no projeto de software. Um padrão de projeto é um template (descrição ou modelo) de como resolver um problema recorrente e que pode ser usado em muitas situações diferentes, ou seja, os padrões de projeto nada mais são as melhores práticas (formalizadas, testadas e validadas) para resolver problemas comuns no desenvolvimento de aplicações e sistemas. Os Padrões de Projeto (Design Patterns), não são somente aplicados em desenvolvimento de software; design patterns podem ser encontrados em diversas áreas, da engenharia até da arquitetura. Em 1970, o arquiteto Christopher Alexander introduziu pela primeira vez a ideia de desenvolver um conjunto de modelos para discussões sobre design. Ele escreveu:
+
+> Cada pattern descreve um problema que ocorre várias vezes ao nosso redor e com isso, descrevem a solução para o problema de uma maneira que você pode usar essa solução diversas vezes sem ter que fazer a mesma coisa duas ou mais vezes.</p>
 
 <h2>3.1 Tipos de Padrões de Projeto Usados no BelApp</h2>
 

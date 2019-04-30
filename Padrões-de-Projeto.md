@@ -7,8 +7,9 @@
 
 <h2>2.2 Padrão de Arquitetura usado no projeto</h2>
 <h3>MVP (Model-View-Presenter)</h3>
-<p align="justify">O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.
-View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
+<p align="justify">O padrão de arquitetura escolhido para o projeto foi o MVP (Model-View-Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter.</p>
+
+<p align="justify">View é a camada responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o mesmo.</p>
 
 <p align="justify">O Model é responsável por manipular os dados que são persistidos pela aplicação, o que inclui fazer as validações necessárias antes que esses dados possam ser armazenados no banco de dados do aplicativo.
 Finalmente, o Presenter exerce o papel de mediador entre a Model e a View. Ele recebe da View as informações passadas pelo usuário e as envia para a Model a fim de manipular os dados antes que possam ser atualizados no banco de dados, ou ainda requisitar os dados do banco e os enviar para a View, para que esses dados possam ser visualizados pelo usuário.
@@ -50,7 +51,7 @@ public class FirebaseUtils {
 <p align="justify">Oferecer uma interface única para um conjunto de interfaces de um subsistema. Facade define uma interface de nível mais elevado que torna o subsistema mais fácil de usar, ou seja, o padrão Facade oculta a complexidade de uma ou mais classes através da sua fachada (classe única), mediando a interação entre o cliente e o subsistema (encapsulando os detalhes de implementação do cliente e subsistema), assim diminuindo o acoplamento. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.</p>
 
 <h3>DAO (Data Access Object)</h3>
-<p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p?
+<p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p>
 ```java
 public class AgendamentoDAO {
 

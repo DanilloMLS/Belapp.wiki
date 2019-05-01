@@ -29,8 +29,8 @@ Apesar de seguirmos o padrão MVP em todo projeto, em alguns casos pontuais pode
 
 > Cada pattern descreve um problema que ocorre várias vezes ao nosso redor e com isso, descrevem a solução para o problema de uma maneira que você pode usar essa solução diversas vezes sem ter que fazer a mesma coisa duas ou mais vezes.</p>
 
-## **⚠️ATENÇÃO!!!**
-<p align="justify">Design patterns não são a bala de prata (solução de todos os problemas). Você deve ter o entendimento geral do seu problema, generalizá-lo e então aplicar o pattern apropriado para a solução desse problema. Porém, nem todos os problemas requerem um design pattern. É verdade que o design pattern pode ajudar a tornar problemas complexos em problemas simples, porém eles também podem tornar problemas simples em problemas complexos
+## ⚠️ATENÇÃO!!!
+<p align="justify">Design patterns não são a bala de prata (solução de todos os problemas). Você deve ter o entendimento geral do seu problema, generalizá-lo e então aplicar o pattern apropriado para a solução desse problema. Porém, nem todos os problemas requerem um design pattern. É verdade que o design pattern pode ajudar a tornar problemas complexos em problemas simples, porém eles também podem tornar problemas simples em problemas complexos.</p>
 
 <h2>3.1 Tipos de Padrões de Projeto Usados no BelApp</h2>
 
@@ -55,10 +55,13 @@ public class FirebaseUtils {
     }
 ```
 <h3>Facade</h3>
-<p align="justify">Oferecer uma interface única para um conjunto de interfaces de um subsistema. Facade define uma interface de nível mais elevado que torna o subsistema mais fácil de usar, ou seja, o padrão Facade oculta a complexidade de uma ou mais classes através da sua fachada (classe única), mediando a interação entre o cliente e o subsistema (encapsulando os detalhes de implementação do cliente e subsistema), assim diminuindo o acoplamento. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.</p>
+<p align="justify">O Padrão Facade é um padrão de design de software usado comumente com programação orientada a objetos. Este nome é uma analogia para uma fachada arquitetural. Um Facade é um objeto que provê uma interface simplificada para um corpo de código maior, como por exemplo, uma API. O Padrão Facade é do tipo estrutural. É usado quando um sistema é muito complexo ou difícil de entender, já que possui um grande número de classes independentes ou se trechos de código fonte estão indisponíveis. Este padrão esconde as complexidades de um sistema maior e provê uma interface simplificada ao cliente. Tipicamente envolve uma única classe responsável por englobar uma série de membros requeridos pelo cliente. Estes membros acessam o sistema em nome do Facade e escondem os detalhes de implementação. Um exemplo do padrão Facade é o padrão DAO (Data Access Object) para persistência de dados, o qual foi utilizado no BelApp.</p>
 
 <h3>DAO (Data Access Object)</h3>
 <p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p>
+
+> ⚠️Observação
+<p align="justify"> Entretanto, no desenvolvimento do BelApp houve uma modificação do Padrão Facade fazendo com que ao invés de termos uma unica classe DAO responsável por fazer a separação da Persistência da Regra de Negócios, temos uma classe DAO para cada Objeto. Logo, levantamos uma observação para melhoramentos futuros desse aplicativo de que seria conveniente a criação de uma Facade para controlar o acesso as classes DAOs.
 
 ```java
 public class AgendamentoDAO {

@@ -61,7 +61,7 @@ Este padrão esconde as complexidades de um sistema maior e provê uma interface
 <h3>DAO (Data Access Object)</h3>
 <p align="justify">Padrão para persistência de dados que permite separar regras de negócio  das regras de acesso a banco de dados. O objeto DAO tem como responsabilidade única (princípio da responsabilidade única) prover uma interface para acessar os dados (ler e gravar) no banco de dados, dessa forma abstraindo o processo de manipulação do banco de dados da camada de negócios, pois o DAO evita que o código de persistência se espalhe pela aplicação inteira, tornando a manutenção e evolução menos onerosa.</p>
 
-> ⚠️Observação
+##> ⚠️Observação
 <p align="justify"> Entretanto, no desenvolvimento do BelApp ao invés de termos uma unica classe DAO responsável por fazer a separação da Persistência da Regra de Negócios, temos uma classe DAO para cada Objeto. Logo, levantamos uma observação para melhoramentos futuros desse aplicativo de que seria conveniente a criação de uma Facade (Facade DAO) única para controlar o acesso as demais classes DAOs.
 
 ```java
@@ -95,7 +95,7 @@ public class AgendamentoDAO {
 
 
 <h3>Adapter</h3>
-<p align="justify">Converter a interface de uma classe em outra interface esperada pelos clientes. Adapter permite a comunicação entre classes que não poderiam trabalhar juntas devido a incompatibilidade de suas interfaces.</p>
+<p align="justify">Padrão de design que tem o objetivo de converter a interface de uma classe em outra interface esperada pelos clientes. Adapter permite a comunicação entre classes que não poderiam trabalhar juntas devido a incompatibilidade de suas interfaces.</p>
 
 ```java
 public class EstabelecimentoAdapter extends BaseAdapter {

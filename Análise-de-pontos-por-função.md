@@ -17,16 +17,9 @@ softwares ou contratar serviços.
 2. Identificar o escopo da contagem e a fronteira da aplicação
 3. Contar funções: Tipo dados e Tipo transação
 4. Determinar a contagem de pontos de função não ajustados
-5. Determinar o valor do fator de ajuste
-6. Calcular o número dos pontos de função ajustados
 
 # 3. Requisitos do Sistema
 Os requisitos do sistema se encontram explicitados no [Documento de Visão](https://drive.google.com/file/d/1U6rzeMOZ8uUD91tHh12ytepGpDN5u6zE/view) 
 
-# 4. Levantamento dos Pontos de Função
-
-##  4.1 Projeto de desenvolvimento
-<p align="justify">É caracterizado como projeto de desenvolvimento, um novo projeto desde a fase de extração de requisitos até a instalação do mesmo. Neste tipo de projeto é contado na análise de ponto de função todas as funcionalidades fornecidas aos usuários até a instalação do sistema, ou seja, funcionalidades de conversão também são contadas.<p/>
-
-## 4.2 Identificação dos requisitos funcionais 
-### Cadrastro de novo usuário
+# 4. Análise dos Pontos de Função
+Todo o análise dos pontos de Função estão no [Pontos de Função](https://docs.google.com/document/d/1QYwLiOfDjG6RN6vQ92prTlM4lqGIxpm7m7I_m9EXq6c/edit)

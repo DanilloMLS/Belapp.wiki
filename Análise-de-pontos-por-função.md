@@ -19,7 +19,7 @@ softwares ou contratar serviços.
 4. Determinar a contagem de pontos de função não ajustados
 
 # 3. Requisitos do Sistema
-Os requisitos do sistema se encontram explicitados no [Documento de Visão](https://drive.google.com/file/d/1U6rzeMOZ8uUD91tHh12ytepGpDN5u6zE/view) 
+Os requisitos do sistema se encontram explicitados no [Documento de Visão](https://drive.google.com/file/d/1U6rzeMOZ8uUD91tHh12ytepGpDN5u6zE/view?usp=sharing) 
 
 # 4. Análise dos Pontos de Função
-Todo o análise dos pontos de Função estão no [Pontos de Função](https://docs.google.com/document/d/1QYwLiOfDjG6RN6vQ92prTlM4lqGIxpm7m7I_m9EXq6c/edit)
+Todo o análise dos pontos de Função estão no [Pontos de Função]https://docs.google.com/document/d/1QYwLiOfDjG6RN6vQ92prTlM4lqGIxpm7m7I_m9EXq6c/edit?usp=sharing)

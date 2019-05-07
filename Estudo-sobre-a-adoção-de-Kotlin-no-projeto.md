@@ -16,3 +16,9 @@ Kotlin é mais conciso. Estimativas aproximadas indicam um corte de aproximadame
 
 ## Riscos
 Kotlin é 100% interoperável com a linguagem de programação Java e a ênfase principal foi colocada em garantir que sua base de código existente possa interagir adequadamente com o Kotlin. Você pode facilmente chamar o código Kotlin a partir do código Java e Java do Kotlin. Isso torna a adoção muito mais fácil e de menor risco. Há também um conversor automatizado de Java para Kotlin embutido nas principais IDEs que simplifica a migração do código existente.
+
+
+## POC - Prova de conceito
+Um estudo inicial mostrou que a conversão de 50% da base código para kotlin reduziu em 25% o número de linhas de código de todo o projeto (6150 em Java contra 4900 em Kotlin).
+
+Além da redução da base de código, várias áreas se tornaram de mais fácil manutenção e compreenção, com destaque as entidades armazenadas em banco de dados. cuja a redução na quantidade de linhas de código se mostrou superior à 50%.

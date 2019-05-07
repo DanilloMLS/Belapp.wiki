@@ -8,7 +8,18 @@ Este caso cobre o caso de usuarios que ja registraram um estabelecimento e agora
 
 ![](https://i.imgur.com/dTUmymE.png)
 
-## UC 03 - Usuario comum quer buscar um servico
+## UC 03 - Buscar um servico
 Cobre o caso em que o usuario quer fazer algum servico, por ex, cortar o cabelo
 
 ![](https://i.imgur.com/MkdIc53.png)
+
+## UC 04 - Favoritar estabelecimento
+Este caso serve para que usuarios possam favoritar um estabelecimento
+![](https://i.imgur.com/BeZa37M.png)
+
+## UC 05 - Listar favoritos
+Listar estabelecimentos favoritos do usuario
+
+![](https://i.imgur.com/t5MF9Tr.png)
+
+
